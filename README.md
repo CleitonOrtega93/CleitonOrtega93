@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Cleiton Ortega
 
-<!--
-**CleitonOrtega93/CleitonOrtega93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia de Software  
+📍 Cascavel - PR, Brasil  
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
+Atualmente estou aprendendo programação e desenvolvimento de software.
+Este GitHub é onde guardo meus projetos, estudos e experimentos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Tecnologias que estou aprendendo
+- Python
+- Git
+- GitHub
+- Lógica de programação
+
+## 📂 Projetos
+- primeiro-projeto-python
+- calculadora-python
+
+## 📫 Contato
+Em breve adicionarei LinkedIn e outras formas de contato.
